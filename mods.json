@@ -45,6 +45,15 @@
       "description": "Slows down the game and gives you perfect window luck",
       "download_url": "https://github.com/Momo-Modding/Momo-Mod-Database/releases/download/TASMod/TAS.Mod.zip",
       "dependencies": []
+    },
+    {
+      "id": "kibbles_momo",
+      "name": "Kibbles Momo",
+      "author": "Kibbles",
+      "version": "1.0.0",
+      "description": "Momo walks in a random path and spawns inside the house as soon as you start. Adds 5 extra gasoline spray spots and the exact same windows open everytime.",
+      "download_url": "https://github.com/Momo-Modding/Momo-Mod-Database/releases/download/KibblesMomo/KibblesMomo.zip",
+      "dependencies": []
     }
   ]
 }
