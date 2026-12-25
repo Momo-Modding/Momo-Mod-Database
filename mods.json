@@ -54,6 +54,15 @@
       "description": "Momo walks in a random path and spawns inside the house as soon as you start. Adds 5 extra gasoline spray spots and the exact same windows open everytime.",
       "download_url": "https://github.com/Momo-Modding/Momo-Mod-Database/releases/download/KibblesMomo/KibblesMomo.zip",
       "dependencies": []
+    },
+    {
+      "id": "momo_multiplayer",
+      "name": "Momo Multiplayer",
+      "author": "ABU008",
+      "version": "1.0.0",
+      "description": "Adds online multiplayer with Co-op and Player as Momo modes, room codes, a public server browser, chat, and customizable game rules.",
+      "download_url": "https://github.com/Momo-Modding/Momo-Mod-Database/releases/download/MomoMultiplayer/MomoMultiplayer.zip",
+      "dependencies": []
     }
   ]
 }
